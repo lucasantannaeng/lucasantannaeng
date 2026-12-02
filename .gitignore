@@ -137,3 +137,6 @@ pnpm-debug.log*
 *.7z
 *.tar.gz
 *.rar
+
+# --- Local Knowledge / Codebase Indexes ---
+graphify-out/
