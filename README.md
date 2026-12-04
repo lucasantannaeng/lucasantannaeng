@@ -77,11 +77,11 @@ Interactive 3D Exploded-View Engineering Simulators (Three.js) and production so
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed [`18a7caa`](https://github.com/lucasantannaeng/gym-maintenance-platform/commit/18a7caaa82841850b8883c792e183876cf12d8dd) to [lucasantannaeng/gym-maintenance-platform](https://github.com/lucasantannaeng/gym-maintenance-platform) - *feat: integrate 3D forensic teardown simulator, PNCP rada...*
-2. 🔨 Pushed [`b7fe691`](https://github.com/lucasantannaeng/FinMaster/commit/b7fe691840886e5fb4461edf4e7ed820fdd2aa6f) to [lucasantannaeng/FinMaster](https://github.com/lucasantannaeng/FinMaster) - *fix(ui): refine dashboard validation, styling, and depend...*
-3. 🔨 Pushed [`df377fb`](https://github.com/lucasantannaeng/SolarCad/commit/df377fbce9f24b543a6d44681d5c71d34caa88cc) to [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad) - *docs: integrate interactive 3D structural teardown simula...*
-4. 🔨 Pushed [`7ebf838`](https://github.com/lucasantannaeng/white-label-crm/commit/7ebf838f70edffdaccb5da570bdea8483920bc01) to [lucasantannaeng/white-label-crm](https://github.com/lucasantannaeng/white-label-crm) - *fix(compliance): resolve telemetry consent events, protot...*
-5. 🔨 Pushed [`6d28240`](https://github.com/lucasantannaeng/lucasantannaeng/commit/6d282400b7906fc92992e86648545848c326a704) to [lucasantannaeng/lucasantannaeng](https://github.com/lucasantannaeng/lucasantannaeng) - *docs: integrate interactive 3D engineering simulators int...*
+1. 🔨 Pushed [`0afddc5`](https://github.com/lucasantannaeng/lucasantannaeng/commit/0afddc55dea5a14b36c60ca1f1001e566bd691c1) to [lucasantannaeng/lucasantannaeng](https://github.com/lucasantannaeng/lucasantannaeng) - *chore(profile): sync recent activity and ignore graphify-out*
+2. 🔨 Pushed [`f6e0fa5`](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot/commit/f6e0fa5a9f026a6cc5250b9df0b9bf0b4062cad7) to [lucasantannaeng/Antigravity-Telegram-Bot](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot) - *refactor(bot): update default model to gemini-4-hydrogen,...*
+3. 🔨 Pushed [`1dfeb3b`](https://github.com/lucasantannaeng/ThermalLoadCalculator/commit/1dfeb3b3feb7bc6f6ebb275e2bce71de30659ac3) to [lucasantannaeng/ThermalLoadCalculator](https://github.com/lucasantannaeng/ThermalLoadCalculator) - *feat: integrate interactive 3D HVAC/PMOC teardown simulat...*
+4. 🔨 Pushed [`18a7caa`](https://github.com/lucasantannaeng/gym-maintenance-platform/commit/18a7caaa82841850b8883c792e183876cf12d8dd) to [lucasantannaeng/gym-maintenance-platform](https://github.com/lucasantannaeng/gym-maintenance-platform) - *feat: integrate 3D forensic teardown simulator, PNCP rada...*
+5. 🔨 Pushed [`b7fe691`](https://github.com/lucasantannaeng/FinMaster/commit/b7fe691840886e5fb4461edf4e7ed820fdd2aa6f) to [lucasantannaeng/FinMaster](https://github.com/lucasantannaeng/FinMaster) - *fix(ui): refine dashboard validation, styling, and depend...*
 <!--END_SECTION:activity-->
 
 ---
