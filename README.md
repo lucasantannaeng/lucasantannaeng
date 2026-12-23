@@ -77,11 +77,11 @@ Interactive 3D Exploded-View Engineering Simulators (Three.js) and production so
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.5.4](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.5.4) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
-2. 🔨 Pushed [`1df94fb`](https://github.com/lucasantannaeng/ThermalLoadCalculator/commit/1df94fbb73a5570bec82254132ef34eb57a885ab) to [lucasantannaeng/ThermalLoadCalculator](https://github.com/lucasantannaeng/ThermalLoadCalculator) - *chore: add graphify merge driver in .gitattributes*
-3. 🔨 Pushed [`98026fe`](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot/commit/98026fe297bce5d68f14c1367e5c7268c3c947bb) to [lucasantannaeng/Antigravity-Telegram-Bot](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot) - *chore: add graphify merge driver in .gitattributes*
-4. 🔨 Pushed [`f894eaf`](https://github.com/lucasantannaeng/lucasantannaeng/commit/f894eafc146904e970ab931b8dd0c29c91a9d809) to [lucasantannaeng/lucasantannaeng](https://github.com/lucasantannaeng/lucasantannaeng) - *chore: add graphify merge driver in .gitattributes*
-5. 🔨 Pushed [`9ae1a8e`](https://github.com/lucasantannaeng/FinMaster/commit/9ae1a8eeb0f39430afbc4f43cb13683904052f5a) to [lucasantannaeng/FinMaster](https://github.com/lucasantannaeng/FinMaster) - *fix(deps): remediate dompurify npm audit vulnerability*
+1. 🚀 Published release [v1.6.0](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.6.0) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
+2. 🚀 Published release [v1.5.4](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.5.4) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
+3. 🔨 Pushed [`1df94fb`](https://github.com/lucasantannaeng/ThermalLoadCalculator/commit/1df94fbb73a5570bec82254132ef34eb57a885ab) to [lucasantannaeng/ThermalLoadCalculator](https://github.com/lucasantannaeng/ThermalLoadCalculator) - *chore: add graphify merge driver in .gitattributes*
+4. 🔨 Pushed [`98026fe`](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot/commit/98026fe297bce5d68f14c1367e5c7268c3c947bb) to [lucasantannaeng/Antigravity-Telegram-Bot](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot) - *chore: add graphify merge driver in .gitattributes*
+5. 🔨 Pushed [`f894eaf`](https://github.com/lucasantannaeng/lucasantannaeng/commit/f894eafc146904e970ab931b8dd0c29c91a9d809) to [lucasantannaeng/lucasantannaeng](https://github.com/lucasantannaeng/lucasantannaeng) - *chore: add graphify merge driver in .gitattributes*
 <!--END_SECTION:activity-->
 
 ---
