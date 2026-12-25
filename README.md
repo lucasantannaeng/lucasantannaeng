@@ -77,11 +77,11 @@ Interactive 3D Exploded-View Engineering Simulators (Three.js) and production so
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.6.1](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.6.1) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
-2. 🚀 Published release [v1.6.0](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.6.0) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
-3. 🚀 Published release [v1.5.4](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.5.4) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
-4. 🔨 Pushed [`1df94fb`](https://github.com/lucasantannaeng/ThermalLoadCalculator/commit/1df94fbb73a5570bec82254132ef34eb57a885ab) to [lucasantannaeng/ThermalLoadCalculator](https://github.com/lucasantannaeng/ThermalLoadCalculator) - *chore: add graphify merge driver in .gitattributes*
-5. 🔨 Pushed [`98026fe`](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot/commit/98026fe297bce5d68f14c1367e5c7268c3c947bb) to [lucasantannaeng/Antigravity-Telegram-Bot](https://github.com/lucasantannaeng/Antigravity-Telegram-Bot) - *chore: add graphify merge driver in .gitattributes*
+1. 🔨 Pushed [`a04d6a5`](https://github.com/lucasantannaeng/SolarCad/commit/a04d6a508367ccf026e24f65a28228e12949ad21) to [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad) - *fix(showcase): remove numerical calculation formulas from...*
+2. 🚀 Published release [v1.6.1](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.6.1) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
+3. 🚀 Published release [v1.6.0](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.6.0) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
+4. 🚀 Published release [v1.5.4](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.5.4) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
+5. 🔨 Pushed [`1df94fb`](https://github.com/lucasantannaeng/ThermalLoadCalculator/commit/1df94fbb73a5570bec82254132ef34eb57a885ab) to [lucasantannaeng/ThermalLoadCalculator](https://github.com/lucasantannaeng/ThermalLoadCalculator) - *chore: add graphify merge driver in .gitattributes*
 <!--END_SECTION:activity-->
 
 ---
