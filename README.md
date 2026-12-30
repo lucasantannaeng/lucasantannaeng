@@ -77,11 +77,11 @@ Interactive 3D Exploded-View Engineering Simulators (Three.js) and production so
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.6.3](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.6.3) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
-2. 🔨 Pushed [`0527ed5`](https://github.com/lucasantannaeng/SolarCad/commit/0527ed5ae3e6232abb6b10e74ad2c78ba4556f71) to [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad) - *docs(showcase): sync README and landing page with latest ...*
-3. 🚀 Published release [v1.6.2](https://github.com/lucasantannaeng/SolarCad/releases/tag/untagged-9dc24548f5312815f266) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
-4. 🔨 Pushed [`a04d6a5`](https://github.com/lucasantannaeng/SolarCad/commit/a04d6a508367ccf026e24f65a28228e12949ad21) to [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad) - *fix(showcase): remove numerical calculation formulas from...*
-5. 🚀 Published release [v1.6.1](https://github.com/lucasantannaeng/SolarCad/releases/tag/untagged-8259f080ed28f695a78d) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
+1. 🔨 Pushed [`34c25b8`](https://github.com/lucasantannaeng/SolarCad/commit/34c25b84ff8f1f7fd26769ee3b7ac448bd11e42c) to [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad) - *docs(showcase): sync v1.6.3 release, automated checks, BE...*
+2. 🔨 Pushed [`94d053d`](https://github.com/lucasantannaeng/SolarCad/commit/94d053d6c795ff4ccbfab797ed0cef28e2e3be24) to [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad) - *docs(showcase): update automated verification count to 953*
+3. 🚀 Published release [v1.6.3](https://github.com/lucasantannaeng/SolarCad/releases/tag/v1.6.3) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
+4. 🔨 Pushed [`0527ed5`](https://github.com/lucasantannaeng/SolarCad/commit/0527ed5ae3e6232abb6b10e74ad2c78ba4556f71) to [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad) - *docs(showcase): sync README and landing page with latest ...*
+5. 🚀 Published release [v1.6.2](https://github.com/lucasantannaeng/SolarCad/releases/tag/untagged-9dc24548f5312815f266) in [lucasantannaeng/SolarCad](https://github.com/lucasantannaeng/SolarCad)
 <!--END_SECTION:activity-->
 
 ---
